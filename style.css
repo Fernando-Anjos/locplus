@@ -1,0 +1,258 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 230px;
+    background: #263445;
+    color: white;
+    flex-shrink: 0;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9edf2;
+    color: #263445;
+}
+
+nav a {
+    display: flex;
+    color: white;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #008b8b;
+    border-radius: 5px;
+}
+
+.company-name{
+    display: flex;
+    height: 120px;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.img-menu {    
+    height: 80px;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    
+    align-items: center;
+    gap: 20px;
+}
+
+/* INFORMAÇÕES GERAIS */
+
+.header {
+    background: #263445;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.header h2 {
+    margin-bottom: 20px;
+}
+
+.header-info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.header-info span {
+    display: block;
+    color: #aab7c7;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+/* CARDS DOS VEÍCULOS */
+
+.vehicles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.vehicle-card {
+    background: #edf0f4;
+    padding: 22px;
+    border-radius: 12px;
+
+    /* Efeito de relevo raso */
+    border: 1px solid #ffffff;
+    box-shadow:
+        5px 5px 12px #cbd0d8,
+        -5px -5px 12px #ffffff;
+}
+
+.vehicle-title {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+/* ÁREA DO CARRO */
+
+.car-display {
+    height: 230px;
+    background: #e3e7ed;
+    border-radius: 10px;
+    margin-bottom: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        inset 3px 3px 7px #cbd0d8,
+        inset -3px -3px 7px #ffffff;
+}
+
+.car-display img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+/* INFORMAÇÕES */
+
+.section {
+    margin-bottom: 22px;
+}
+
+.section h3 {
+    font-size: 13px;
+    color: #536477;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d5dbe3;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 0;
+    font-size: 13px;
+}
+
+.info-row span:first-child {
+    color: #758396;
+}
+
+.info-row span:last-child {
+    font-weight: 600;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+    .vehicles {
+        grid-template-columns: 1fr;
+    }
+
+    .header-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.car-display {
+    width: 100%;
+    height: 300px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#car-model {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.damage-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.damage-content {
+    background: white;
+    color: #222;
+    width: 380px;
+    max-width: 90%;
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.damage-content textarea {
+    min-height: 90px;
+    resize: vertical;
+    padding: 10px;
+}
+
+.damage-content input {
+    width: 100%;
+}
+
+#photo-preview {
+    display: none;
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.damage-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.damage-actions button {
+    flex: 1;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.red-text {
+    color: red;
+}

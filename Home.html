@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Painel de Locação</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- MENU LATERAL -->
+
+        <aside class="sidebar">
+            <div class="company-name">
+
+                <h2>LOC+</h2>
+            </div>            
+
+            <nav  class="navbar">
+                <a href="#">
+                    <img src="images/dashboard.png" class="img-menu" alt="Dashboard">  
+                </a>
+                <a href="#">
+                    <img src="images/locacao.png" class="img-menu" alt="locacao">
+                </a>
+                <a href="#">
+                    <img src="images/financeiro.png" class="img-menu" alt="financeiro">
+                </a>
+                <a href="#">
+                    <img src="images/metricas.png" class="img-menu" alt="financeiro">
+                </a>
+                <a href="#">
+                    <img src="images/clientes.png" class="img-menu" alt="financeiro">
+                </a>
+                <a href="#">
+                    <img src="images/config.png" class="img-menu" alt="financeiro">
+                </a>
+            </nav>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+
+        <main class="main-content">
+
+            <div class="container">
+
+                <!-- INFORMAÇÕES GERAIS -->
+
+                <header class="header">
+
+                    <h2>Informações da Locação</h2>
+
+                    <div class="header-info">
+
+                        <div>
+                            <span>Contrato</span>
+                            <strong>#000125</strong>
+                        </div>
+
+                        <div>
+                            <span>Cliente</span>
+                            <strong>João Silva</strong>
+                        </div>
+
+                        <div>
+                            <span>Quantidade de veículos</span>
+                            <strong>01</strong>
+                        </div>
+
+                        <div>
+                            <span>Status</span>
+                            <strong>Em andamento</strong>
+                        </div>
+
+                    </div>
+
+                </header>
+
+
+                <!-- VEÍCULOS -->
+
+                <section class="vehicles">
+
+                    <!-- VEÍCULO 1 -->
+
+                    <article class="vehicle-card">
+
+                        <h2 class="vehicle-title">Retirada</h2>
+
+                        <div class="car-display">
+
+                            <!-- Futuramente inserir o carro 3D aqui -->
+
+                            <canvas id="car-model-retirada"></canvas>
+
+                        </div>
+
+
+                        <!-- INFORMAÇÕES DO VEÍCULO -->
+
+                        <section class="section">
+
+                            <h3>Informações do veículo</h3>
+
+                            <div class="info-row">
+                                <span>Retirada</span>
+                                <span>17/02/2026</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Avarias</span>
+                                <span>2</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>KM</span>
+                                <span>114.125 km</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Troca de óleo</span>
+                                <span>117.400</span>
+                            </div>
+
+                        </section>
+
+
+                        <!-- CONTRATO -->
+
+                        <section class="section">
+
+                            <h3>Contrato</h3>
+
+                            <div class="info-row">
+                                <span>Data de retirada</span>
+                                <span>17/05/1997</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Data de devolução</span>
+                                <span>17/10/2000</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Motivo</span>
+                                <span>Locação</span>
+                            </div>
+
+                        </section>
+
+
+                        <!-- CLIENTE -->
+
+                        <section class="section">
+
+                            <h3>Informações do cliente</h3>
+
+                            <div class="info-row">
+                                <span>Nome</span>
+                                <span>João Silva</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>CPF</span>
+                                <span>000.000.000-00</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Telefone</span>
+                                <span>(00) 00000-0000</span>
+                            </div>
+
+                        </section>
+
+                    </article>
+
+
+                    <!-- VEÍCULO 2 -->
+
+                    <article class="vehicle-card">
+
+                        <h2 class="vehicle-title">Devolução</h2>
+
+                        <div class="car-display">
+
+                            <!-- Futuramente inserir o carro 3D aqui -->
+
+                            <canvas id="car-model-devolucao"></canvas>
+
+                        </div>
+
+
+                        <!-- INFORMAÇÕES DO VEÍCULO -->
+
+                        <section class="section">
+
+                            <h3>Informações do veículo</h3>
+
+                            <div class="info-row">
+                                <span>Devolução</span>
+                                <span>17/05/2026</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Avarias</span>
+                                <span>2</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>KM</span>
+                                <span class="red-text">119.355 km</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Troca de óleo</span>
+                                <span>117.400</span>
+                            </div>
+
+                        </section>
+
+
+                        <!-- CONTRATO -->
+
+                        <section class="section">
+
+                            <h3>Contrato</h3>
+
+                            <div class="info-row">
+                                <span>Data de retirada</span>
+                                <span>--/--/----</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Data de devolução</span>
+                                <span>--/--/----</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Motivo</span>
+                                <span>Fim do contrato</span>
+                            </div>
+
+                        </section>
+
+
+                        <!-- CLIENTE -->
+
+                        <section class="section">
+
+                            <h3>Informações do cliente</h3>
+
+                            <div class="info-row">
+                                <span>Nome</span>
+                                <span>João Silva</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>CPF</span>
+                                <span>000.000.000-00</span>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Telefone</span>
+                                <span>(00) 00000-0000</span>
+                            </div>
+
+                        </section>
+
+                    </article>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <div id="damage-modal" class="damage-modal">
+        <div class="damage-content">
+
+            <h2 id="modal-title">Register damage</h2>
+
+            <label for="damage-description">Description</label>
+            <textarea
+                id="damage-description"
+                placeholder="Describe the damage..."
+            ></textarea>
+
+            <label for="damage-photo">Photograph</label>
+            <input
+                type="file"
+                id="damage-photo"
+                accept="image/*"
+            >
+
+            <img id="photo-preview" alt="Damage preview">
+
+            <div class="damage-actions">
+                <button id="save-damage">Save</button>
+                <button id="close-damage">Cancel</button>
+            </div>
+
+        </div>
+    </div>
+
+<script type="importmap">
+{
+    "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+}
+</script>
+
+<script type="module" src="car.js"></script>
+</body>
+
+</html>
